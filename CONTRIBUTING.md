@@ -4,7 +4,7 @@
 
 # Contributing to StuxAPIs Services
 
-StuxAPIs Services is a StuxAPIs project, part of the Stux.Group Brand of Companies. The repository isn't open to public pull requests,
+StuxAPIs Services is a StuxAPIs project, part of the Stux.Group brand of businesses. The repository isn't open to public pull requests,
 and per the [License](README.md#license) section it isn't licensed for redistribution or reuse.
 This document exists for anyone with write access working on it consistently.
 

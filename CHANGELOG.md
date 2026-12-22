@@ -3,6 +3,12 @@
 All notable changes to StuxAPIs Services (services.stuxapis.net) are documented here. This
 project adheres to [Date Versioning](https://datevers.ing) since v26.10.23 (`YY.MM.DD`, the UTC release date, with `-1`, `-2`… for later releases the same day); earlier releases used [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## v26.12.22-1
+
+### Changed
+
+- Says "part of the Stux.Group brand of businesses" instead of "Brand of Companies" in README.md and CONTRIBUTING.md, matching the wording used everywhere else
+
 ## v26.12.22
 
 ### Changed
