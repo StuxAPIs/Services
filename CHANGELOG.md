@@ -3,6 +3,12 @@
 All notable changes to StuxAPIs Services (services.stuxapis.net) are documented here. This
 project adheres to [Date Versioning](https://datevers.ing) since v26.10.23 (`YY.MM.DD`, the UTC release date, with `-1`, `-2`… for later releases the same day); earlier releases used [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## v26.12.22
+
+### Changed
+
+- StuxAPIs' new motto, "The Code That Connects.", replaces "Powering the Stux.Group ecosystem." as the StuxAPIs card's tagline and in the README's footer line
+
 ## v26.11.15-1
 
 ### Changed
